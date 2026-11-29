@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کادر آموزشی | مدرسه نمونه</title>
+  <meta name="description" content="معرفی مدیر، معاونان و معلمان مدرسه">
+
+  <!-- فونت وزیرمتن (برای استفاده آفلاین بعداً فایل فونت را در پوشه fonts بگذارید) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="staff">
+
+<div class="app">
+
+  <!-- ===================== منوی کناری (Sidebar) ===================== -->
+  <aside class="sidebar" id="sidebar">
+    <a href="index.html" class="logo">
+      <span class="logo__icon">م</span>
+      <span class="logo__text">مدرسه نمونه</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="index.html" class="nav__link"><svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>خانه</span></a>
+      <a href="about.html" class="nav__link"><svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>درباره مدرسه</span></a>
+      <a href="news.html" class="nav__link"><svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>اخبار و اطلاعیه‌های عمومی</span></a>
+      <a href="staff.html" class="nav__link active"><svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.4c2.2.7 3.5 2.6 3.5 5.6"/></svg><span>کادر آموزشی</span></a>
+      <a href="#contact" class="nav__link"><svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>تماس با ما</span></a>
+    </nav>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="main-wrap">
+
+    <!-- ===================== نوار بالا ===================== -->
+    <header class="topbar" id="navbar">
+      <button class="burger" id="burger" aria-label="باز و بسته کردن منو">
+        <span></span><span></span><span></span>
+      </button>
+      <h2 class="topbar__title">کادر آموزشی</h2>
+      <div class="topbar__actions">
+        <a href="login.html" class="btn btn--orange">ورود</a>
+        <a href="register.html" class="btn btn--orange">ثبت‌نام</a>
+      </div>
+    </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>کادر آموزشی</h1>
+        <p>معرفی مدیر، معاونان و معلمان مدرسه</p>
+      </div>
+    </section>
+
+    <!--
+      نام‌ها و توضیحات فعلاً نمونه هستند. برای افزودن نفر جدید، یکی از بلوک‌های article را کپی کنید.
+      عکس نداریم؛ فقط نام، سمت و توضیحات تحصیلی نوشته می‌شود.
+    -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">مدیر و معاونان</h2>
+          <p class="section__sub">مدیریت و تیم اجرایی مدرسه</p>
+        </div>
+        <div class="staff__grid">
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">مدیر مدرسه</p>
+            <p class="staff-card__desc">کارشناسی ارشد مدیریت آموزشی؛ ۲۰ سال سابقه مدیریت</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">معاون آموزشی</p>
+            <p class="staff-card__desc">کارشناسی ارشد برنامه‌ریزی درسی؛ ۱۲ سال سابقه</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">معاون پرورشی</p>
+            <p class="staff-card__desc">کارشناسی علوم تربیتی؛ ۱۰ سال سابقه</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">مشاور مدرسه</p>
+            <p class="staff-card__desc">کارشناسی ارشد مشاوره؛ ۸ سال سابقه</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">معلمان</h2>
+          <p class="section__sub">دبیران و مدرسان مدرسه</p>
+        </div>
+        <div class="staff__grid">
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر ریاضی</p>
+            <p class="staff-card__desc">کارشناسی ارشد ریاضی؛ ۱۵ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر فیزیک</p>
+            <p class="staff-card__desc">کارشناسی فیزیک؛ ۱۰ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر شیمی</p>
+            <p class="staff-card__desc">کارشناسی ارشد شیمی؛ ۹ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر زیست‌شناسی</p>
+            <p class="staff-card__desc">کارشناسی زیست‌شناسی؛ ۷ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر ادبیات فارسی</p>
+            <p class="staff-card__desc">کارشناسی ارشد ادبیات فارسی؛ ۱۴ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر زبان انگلیسی</p>
+            <p class="staff-card__desc">کارشناسی زبان انگلیسی؛ ۸ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر عربی و دینی</p>
+            <p class="staff-card__desc">کارشناسی علوم قرآن و حدیث؛ ۱۱ سال سابقه تدریس</p>
+          </article>
+
+          <article class="staff-card">
+            <h3 class="staff-card__name">نام و نام خانوادگی</h3>
+            <p class="staff-card__role">دبیر تربیت بدنی</p>
+            <p class="staff-card__desc">کارشناسی تربیت بدنی؛ ۶ سال سابقه تدریس</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== فوتر (تماس با ما) ===================== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+
+      <!-- ستون ۱: لوگو و اطلاعات تماس -->
+      <div class="footer__col">
+        <!--
+          جای لوگو: عبارت <span>جای لوگو</span> را پاک کنید
+          و بنویسید: <img src="images/logo.png" alt="لوگوی مدرسه">
+        -->
+        <div class="footer__logo"><span>جای لوگو</span></div>
+        <h3 class="footer__name">مدرسه نمونه</h3>
+        <ul class="footer__info">
+          <li><b>آدرس:</b> <span>مشهد، خیابان نمونه، کوچه نمونه، پلاک ۰</span></li>
+          <!-- در href شماره را با کد کشور و بدون صفر و خط تیره بنویسید (مثلاً +985136000000) -->
+          <li><b>تلفن:</b> <a href="tel:+985136000000" dir="ltr">۰۵۱-۳۶۰۰۰۰۰۰</a></li>
+          <li><b>ایمیل:</b> <a href="mailto:info@example.ir" dir="ltr">info@example.ir</a></li>
+        </ul>
+      </div>
+
+      <!-- ستون ۲: پیوندهای سایت -->
+      <div class="footer__col">
+        <h3 class="footer__title">پیوندهای سایت</h3>
+        <ul class="footer__links">
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="about.html">درباره مدرسه</a></li>
+          <li><a href="news.html">اخبار و اطلاعیه‌های عمومی</a></li>
+          <li><a href="staff.html">کادر آموزشی</a></li>
+          <li><a href="index.html#honors">افتخارات مدرسه</a></li>
+          <li><a href="index.html#feedback">پیشنهادات و انتقادات</a></li>
+          <li><a href="portal.html">پرتال دانش‌آموزی</a></li>
+          <li><a href="login.html">ورود به سامانه</a></li>
+          <li><a href="register.html">ثبت‌نام</a></li>
+        </ul>
+      </div>
+
+      <!-- ستون ۳: ارتباط در پیام‌رسان‌ها -->
+      <div class="footer__col">
+        <h3 class="footer__title">ارتباط در پیام‌رسان‌ها</h3>
+
+        <!--
+          آیکن‌ها: آیکن رسمی هر برنامه را با نام‌های images/eitaa.png و images/shad.png ذخیره کنید؛
+          اگر فایل موجود نباشد، به‌جای آن حرف اول نام برنامه نمایش داده می‌شود.
+          لینک‌ها: به‌جای your_id شناسه (آیدی) کانال یا حساب مدرسه را بنویسید.
+        -->
+        <a href="https://eitaa.com/your_id" target="_blank" rel="noopener" class="messenger">
+          <span class="messenger__icon messenger__icon--eitaa">ا<img src="images/eitaa.png" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"></span>
+          <span class="messenger__body">
+            <span class="messenger__name">ایتا</span>
+            <span class="messenger__num" dir="ltr">۰۹۱۲۰۰۰۰۰۰۰</span>
+          </span>
+        </a>
+
+        <a href="https://shad.ir" target="_blank" rel="noopener" class="messenger">
+          <span class="messenger__icon messenger__icon--shad">ش<img src="images/shad.png" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"></span>
+          <span class="messenger__body">
+            <span class="messenger__name">شاد</span>
+            <span class="messenger__num" dir="ltr">۰۹۱۲۰۰۰۰۰۰۰</span>
+          </span>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">© تمامی حقوق مادی و معنوی این سایت متعلق به مدرسه نمونه است.</div>
+    </div>
+  </footer>
+
+  </div><!-- /main-wrap -->
+</div><!-- /app -->
+
+  <script src="js/main.js"></script>
+</body>
+</html>
