@@ -1,111 +1,81 @@
 <?php include 'header_panel.php'; ?>
 
-<main>
-    <!-- بنر خوش آمدگویی -->
-    <div class="welcome-banner">
-        <div>
-            <h2>به سامانه آموزشی خوش آمدید!</h2>
-            <p>با تلاش و یادگیری، به آینده‌ای روشن قدم بگذارید...</p>
+<!-- بنر خوش‌آمدگویی (فقط در داشبورد) -->
+<div class="welcome-banner">
+    <h2>به سامانه آموزشی خوش آمدید!</h2>
+    <p>با تلاش و یادگیری، آینده‌ای روشن بسازید...</p>
+</div>
+
+<!-- گریدها -->
+<div class="dashboard-grid">
+    
+    <div class="panel-box">
+        <h3 class="panel-title">آزمون‌های پیش‌رو <span>مشاهده همه</span></h3>
+        <div class="panel-body">
+            <div class="list-item">
+                <div class="item-info">
+                    <h4>آزمون ریاضی - پایه دهم</h4>
+                    <span>۱۴۰۳/۰۸/۲۷ - ساعت ۱۰:۰۰</span>
+                </div>
+                <span class="badge badge-blue">۲ روز دیگر</span>
+            </div>
+            <div class="list-item">
+                <div class="item-info">
+                    <h4>آزمون کامپیوتر - پایه دهم</h4>
+                    <span>۱۴۰۳/۰۸/۳۰ - ساعت ۱۴:۰۰</span>
+                </div>
+                <span class="badge badge-orange">۵ روز دیگر</span>
+            </div>
         </div>
-        <div class="banner-icon">🎓</div>
     </div>
 
-    <!-- کارت‌های آماری -->
-    <div class="stats-grid">
-        <div class="stat-card">
-            <div class="stat-icon blue-bg">✅</div>
-            <div class="stat-info"><h3>آزمون‌های شرکت‌کرده</h3><p>۸</p></div>
-        </div>
-        <div class="stat-card">
-            <div class="stat-icon blue-bg">📊</div>
-            <div class="stat-info"><h3>میانگین نمرات</h3><p>۱۸.۷۵</p></div>
-        </div>
-        <div class="stat-card">
-            <div class="stat-icon orange-bg">📅</div>
-            <div class="stat-info"><h3>آزمون‌های پیش‌رو</h3><p>۱</p></div>
-        </div>
-        <div class="stat-card">
-            <div class="stat-icon orange-bg">📜</div>
-            <div class="stat-info"><h3>گواهی‌های دریافتی</h3><p>۲</p></div>
+    <div class="panel-box">
+        <h3 class="panel-title">آخرین کارنامه‌ها <span>مشاهده همه</span></h3>
+        <div class="panel-body">
+            <div class="list-item">
+                <div class="item-info">
+                    <h4>آزمون ریاضی</h4>
+                    <span>۱۴۰۳/۰۸/۱۵</span>
+                </div>
+                <span class="badge badge-green">۱۸.۵۰</span>
+            </div>
+            <div class="list-item">
+                <div class="item-info">
+                    <h4>آزمون کامپیوتر</h4>
+                    <span>۱۴۰۳/۰۸/۱۰</span>
+                </div>
+                <span class="badge badge-green">۱۶.۷۵</span>
+            </div>
+            <div class="list-item">
+                <div class="item-info">
+                    <h4>آزمون گرافیک</h4>
+                    <span>۱۴۰۳/۰۸/۰۵</span>
+                </div>
+                <span class="badge badge-green">۱۹.۰۰</span>
+            </div>
         </div>
     </div>
 
-    <!-- شبکه اصلی (نمودار و اطلاعیه‌ها) -->
-    <div class="dashboard-grid">
-        
-        <!-- ستون ۱: نمودار عملکرد -->
-        <div class="panel-box">
-            <h3 class="panel-title">نمودار عملکرد تحصیلی <span>مشاهده همه</span></h3>
-            <div class="chart-container">
-                <canvas id="performanceChart"></canvas>
-            </div>
-        </div>
-
-        <!-- ستون ۲: اطلاعیه‌های جدید -->
-        <div class="panel-box">
-            <h3 class="panel-title">اطلاعیه‌های جدید</h3>
-            
-            <div class="notice-item">
-                <div class="notice-icon" style="background: #fff0e3; color: #ff6b00;">📢</div>
-                <div class="notice-content">
-                    <h4>برگزاری آزمون ریاضی</h4>
-                    <p>در تاریخ ۲۵ آبان - ۱۴۰۳/۰۸/۲۰</p>
+    <div class="panel-box" style="grid-column: 1 / -1;">
+        <h3 class="panel-title">پیام‌ها و اطلاعیه‌ها <span>مشاهده همه</span></h3>
+        <div class="panel-body">
+            <div class="message-item">
+                <div class="message-icon" style="color: #1e6fd9;">📢</div>
+                <div class="item-info">
+                    <h4>اطلاعیه جدید</h4>
+                    <span>برگزاری آزمون جامع نیم‌سال دوم</span>
                 </div>
             </div>
-            <div class="notice-item">
-                <div class="notice-icon" style="background: #e8f1fd; color: #1e6fd9;">ℹ️</div>
-                <div class="notice-content">
-                    <h4>تمدید مهلت ثبت‌نام</h4>
-                    <p>در تاریخ ۲۸ آبان - ۱۴۰۳/۰۸/۲۲</p>
-                </div>
-            </div>
-            <div class="notice-item">
-                <div class="notice-icon" style="background: #e6f7ec; color: #17693a;">🏆</div>
-                <div class="notice-content">
-                    <h4>موفقیت شما در آزمون اخیر</h4>
-                    <p>تبریک می‌گوییم!</p>
+            <div class="message-item">
+                <div class="message-icon" style="color: #ff6b00;">💬</div>
+                <div class="item-info">
+                    <h4>پیام از طرف معاون آموزشی</h4>
+                    <span>در خصوص زمان برگزاری آزمون‌های پایان ترم...</span>
                 </div>
             </div>
         </div>
-
     </div>
-</main>
 
-<script>
-    // رسم نمودار
-    const ctx = document.getElementById('performanceChart').getContext('2d');
-    const gradient = ctx.createLinearGradient(0, 0, 0, 400);
-    gradient.addColorStop(0, 'rgba(30, 111, 217, 0.2)');
-    gradient.addColorStop(1, 'rgba(30, 111, 217, 0)');
-
-    new Chart(ctx, {
-        type: 'line',
-        data: {
-            labels: ['ریاضی', 'فیزیک', 'شیمی', 'ادبیات', 'زبان'],
-            datasets: [{
-                label: 'نمره',
-                data: [18, 15, 17, 19, 20],
-                borderColor: '#1e6fd9',
-                backgroundColor: gradient,
-                borderWidth: 3,
-                pointBackgroundColor: '#fff',
-                pointBorderColor: '#1e6fd9',
-                pointBorderWidth: 2,
-                pointRadius: 5,
-                fill: true,
-                tension: 0.4
-            }]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: { legend: { display: false } },
-            scales: {
-                y: { beginAtZero: true, max: 20, grid: { color: '#f0f0f0' } },
-                x: { grid: { display: false } }
-            }
-        }
-    });
-</script>
+</div>
 
 <?php include 'footer_panel.php'; ?>
